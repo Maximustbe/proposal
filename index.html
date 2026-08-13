@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Предложения по развитию и автоматизации предприятия</title>
+<meta name="description" content="Предложения по развитию, автоматизации и повышению эффективности предприятия">
+<style>
+:root{
+  --bg:#f5f7fb; --card:#fff; --text:#172033; --muted:#647084;
+  --accent:#315efb; --accent2:#7c4dff; --line:#e6eaf2;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  background:var(--bg);color:var(--text);line-height:1.65;
+}
+body:before{
+  content:"";position:fixed;inset:-30vh -10vw auto;height:70vh;z-index:-1;
+  background:radial-gradient(circle at 20% 30%,#dbe5ff 0,transparent 35%),
+             radial-gradient(circle at 80% 20%,#eadfff 0,transparent 34%);
+}
+.container{width:min(1100px,calc(100% - 40px));margin:auto}
+.hero{padding:90px 0 55px}
+.badge{
+  display:inline-flex;align-items:center;gap:8px;padding:8px 13px;border-radius:999px;
+  background:#fff;border:1px solid var(--line);color:var(--accent);font-weight:700;font-size:13px;
+  box-shadow:0 8px 30px rgba(31,45,75,.06)
+}
+h1{font-size:clamp(38px,6vw,68px);line-height:1.05;letter-spacing:-.045em;margin:22px 0 20px;max-width:900px}
+.hero p{font-size:19px;color:var(--muted);max-width:760px;margin:0}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin:35px 0 80px}
+.card{
+  background:rgba(255,255,255,.82);backdrop-filter:blur(14px);border:1px solid var(--line);
+  border-radius:24px;padding:30px;box-shadow:0 18px 55px rgba(31,45,75,.07);
+  transition:.3s ease;position:relative;overflow:hidden;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 25px 65px rgba(31,45,75,.11)}
+.card:before{content:"";position:absolute;left:0;top:0;width:100%;height:4px;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+.number{font-size:13px;font-weight:800;color:var(--accent);letter-spacing:.12em;text-transform:uppercase}
+h2{font-size:26px;line-height:1.2;margin:9px 0 16px}
+h3{font-size:17px;margin:24px 0 10px}
+p{margin:0 0 14px}
+ul{padding-left:20px;margin:10px 0}
+li{margin:7px 0}
+.highlight{
+  margin:16px 0;padding:16px 18px;border-radius:16px;background:#f0f4ff;
+  border:1px solid #dfe7ff
+}
+.highlight strong{color:#254dcc}
+.results{margin:0 0 70px}
+.results h2{font-size:34px}
+.result-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.result{
+  padding:20px;border-radius:18px;background:#fff;border:1px solid var(--line);
+  min-height:125px;font-weight:650
+}
+.result span{display:block;font-size:24px;margin-bottom:8px}
+.footer{padding:35px 0 70px;color:var(--muted);text-align:center;font-size:14px}
+.reveal{opacity:0;transform:translateY(25px);animation:show .7s ease forwards}
+.card:nth-child(2){animation-delay:.08s}.card:nth-child(3){animation-delay:.16s}.card:nth-child(4){animation-delay:.24s}
+@keyframes show{to{opacity:1;transform:none}}
+@media(max-width:800px){
+ .grid,.result-grid{grid-template-columns:1fr}
+ .hero{padding-top:55px}
+ .container{width:min(100% - 26px,1100px)}
+ .card{padding:23px}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+<div class="container">
+  <div class="badge">ПРЕДЛОЖЕНИЯ ПО РАЗВИТИЮ ПРЕДПРИЯТИЯ</div>
+  <h1>Развитие и автоматизация предприятия</h1>
+  <p>Идеи, направленные на повышение эффективности, снижение влияния человеческого фактора, развитие сотрудников и создание дополнительных источников дохода.</p>
+</div>
+</header>
+
+<main class="container">
+<section class="grid">
+
+<article class="card reveal">
+<div class="number">01 / Автоматизация</div>
+<h2>Автоматизация проверки, сверки и погрузки продукции</h2>
+<p>Предлагаю рассмотреть возможность автоматизации процессов проверки, сверки и погрузки продукции с использованием QR-кодов, NFC-меток и других технологий идентификации.</p>
+<p>При комплектации заказа система может автоматически фиксировать каждую единицу продукции, сверять фактическое количество и состав заказа с данными в системе, а на этапе погрузки подтверждать, что необходимая продукция действительно загружена.</p>
+<div class="highlight"><strong>Эффект:</strong> меньше ошибок, пересортицы и недостач; быстрее проверка; прозрачнее движение продукции.</div>
+<p>В дальнейшем систему можно связать со складским учётом и производственными данными.</p>
+</article>
+
+<article class="card reveal">
+<div class="number">02 / Люди</div>
+<h2>Система адаптации и подготовки новых сотрудников</h2>
+<p>Предлагаю создать единый подход к адаптации новых сотрудников: для каждого цеха и основных должностей разработать короткие и понятные инструкции по обязанностям, порядку работы, качеству, безопасности и оборудованию.</p>
+<p>Дополнительно внедрить систему <strong>Buddy</strong> — закрепление за новым сотрудником опытного работника, который помогает пройти адаптацию и сопровождает сотрудника в течение испытательного срока.</p>
+<p>Перспективным направлением считаю сотрудничество с колледжами в рамках <strong>дуального обучения</strong>. Студенты смогут совмещать теорию с практической подготовкой непосредственно на предприятии.</p>
+<div class="highlight"><strong>Цель:</strong> самостоятельно формировать кадровый резерв и выращивать специалистов под потребности предприятия.</div>
+<p>Это может снизить зависимость от внешнего рынка труда и уровень текучести кадров.</p>
+</article>
+
+<article class="card reveal">
+<div class="number">03 / Доход</div>
+<h2>Развитие сервисного центра</h2>
+<p>Предлагаю рассмотреть более активное развитие сервисного центра и выделение его в самостоятельное направление бизнеса.</p>
+<p>Помимо продажи основной продукции, компания может получать дополнительный доход от ремонта, технического обслуживания и восстановления продукции.</p>
+<p>Магазины и постоянные клиенты уже приобретают основную продукцию компании, поэтому с этой же клиентской базой можно дополнительно работать через сервисное обслуживание.</p>
+<p>Для этого можно отдельно развивать продвижение сервисного центра, сформировать понятный перечень услуг и систему ценообразования.</p>
+<div class="highlight"><strong>Эффект:</strong> дополнительный регулярный источник дохода и увеличение жизненного цикла клиента.</div>
+</article>
+
+<article class="card reveal">
+<div class="number">04 / Аналитика</div>
+<h2>Система прогнозирования запасов и закупок</h2>
+<p>Предлагаю разработать единую аналитическую систему для контроля остатков сырья, прогнозирования потребности и оптимизации закупок.</p>
+<p>Система может учитывать текущие остатки, скорость расходования, историю потребления, производственные планы, сезонность, сроки поставки и минимально необходимый запас.</p>
+<p>Для анализа запасов можно применять <strong>ABC- и XYZ-анализ</strong> и другие методы классификации.</p>
+<ul>
+<li>прогнозирование будущей потребности;</li>
+<li>рекомендации по срокам и объёмам закупок;</li>
+<li>предупреждение о возможном дефиците;</li>
+<li>выявление избыточных запасов.</li>
+</ul>
+<div class="highlight"><strong>Цель:</strong> перейти от реакции на нехватку к прогнозируемому управлению запасами.</div>
+</article>
+
+</section>
+
+<section class="card results reveal">
+<h2>05 / Единая система задач и чек-листов</h2>
+<p>Также предлагаю внедрить простую цифровую систему управления задачами и контроля выполнения работ. На первом этапе для этого не обязательно создавать дорогую CRM — можно использовать бесплатные или малозатратные инструменты на основе таблиц и Kanban-досок.</p>
+<p>Для каждого цеха можно создать рабочую доску:</p>
+<div class="highlight"><strong>Новые задачи → В работе → Требует проверки → Выполнено</strong></div>
+<p>Каждая задача может содержать ответственного сотрудника, срок, приоритет, чек-лист, комментарии и фотографии.</p>
+<h3>Отдельные чек-листы</h3>
+<div class="result-grid">
+<div class="result"><span>✓</span>Начало и окончание смены</div>
+<div class="result"><span>⚙</span>Проверка оборудования</div>
+<div class="result"><span>◈</span>Контроль качества</div>
+<div class="result"><span>↗</span>Адаптация сотрудников</div>
+</div>
+<p style="margin-top:20px">Для руководителя это даст возможность видеть общую картину: какие задачи выполняются, где возникают проблемы, кто отвечает за их решение и какие вопросы остаются нерешёнными.</p>
+</section>
+
+<section class="results reveal">
+<h2>Общий результат</h2>
+<div class="result-grid">
+<div class="result"><span>01</span>Снижение количества ошибок и влияния человеческого фактора.</div>
+<div class="result"><span>02</span>Ускорение производственных и складских процессов.</div>
+<div class="result"><span>03</span>Формирование собственного кадрового резерва.</div>
+<div class="result"><span>04</span>Оптимизация запасов и закупок.</div>
+<div class="result"><span>05</span>Дополнительный источник дохода через сервис.</div>
+<div class="result"><span>06</span>Повышение прозрачности работы предприятия.</div>
+<div class="result"><span>07</span>Постепенная цифровизация управления.</div>
+<div class="result"><span>08</span>Возможность тестировать решения поэтапно.</div>
+</div>
+</section>
+</main>
+
+<footer class="footer">
+<div class="container">Предложения по развитию и автоматизации предприятия</div>
+</footer>
+</body>
+</html>
